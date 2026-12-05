@@ -35,13 +35,3 @@ module "s3" {
   project_name = var.project_name
   bucket_prefix = var.bucket_prefix
 }
-
-# Preserve existing Terraform state when moving from the original monolithic main.tf.
-moved { from = aws_vpc.demo_vpc to = module.vpc.aws_vpc.this }
-moved { from = aws_subnet.demo_subnet to = module.vpc.aws_subnet.public }
-moved { from = aws_internet_gateway.demo_igw to = module.vpc.aws_internet_gateway.this }
-moved { from = aws_route_table.demo_RT to = module.vpc.aws_route_table.public }
-moved { from = aws_route_table_association.demo_association to = module.vpc.aws_route_table_association.public }
-moved { from = aws_security_group.demo_sg to = module.security_group.aws_security_group.this }
-moved { from = aws_instance.demo_instance to = module.ec2.aws_instance.this }
-moved { from = aws_s3_bucket.demo_bucket to = module.s3.aws_s3_bucket.this }
