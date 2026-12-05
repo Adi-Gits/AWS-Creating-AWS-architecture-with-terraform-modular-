@@ -1,2 +1,7 @@
-variable "project_name" { type = string }
-variable "bucket_prefix" { type = string }
+variable "project_name" {
+  type = string 
+}
+
+variable "bucket_prefix" {
+  type = string 
+}
