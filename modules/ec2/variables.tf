@@ -19,5 +19,6 @@ variable "security_group_id" {
 }
 
 variable "key_name" {
-  type = string default = null 
+  type = string 
+  default = null 
 }
